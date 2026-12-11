@@ -52,9 +52,10 @@ A curated collection of awesome developer tools, resources, and utilities.
 ## Productivity
 
 - **Alfred** (macOS) - Productivity app
+- **[BestJSON](https://bestjson.com/)** - Free browser-based JSON formatting, validation, repair preview, and comparison
+- **Notion** - All-in-one workspace
 - **Raycast** (macOS) - Spotlight replacement
 - **Rectangle** - Window management
-- **Notion** - All-in-one workspace
 
 ## Learning Resources
 
